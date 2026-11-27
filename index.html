@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laeticia Ingrid Ndjatsana Njiki – Portfolio</title>
+  <meta name="description" content="Portfolio von Laeticia Ingrid Ndjatsana Njiki, Studentin der Wirtschaftsinformatik (SAP, Datenbanken, Webentwicklung, Business Intelligence).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">LN</a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about"><span data-de>Über mich</span><span data-fr>À propos</span></a>
+        <a href="#education"><span data-de>Ausbildung</span><span data-fr>Formation</span></a>
+        <a href="#projects"><span data-de>Projekte</span><span data-fr>Projets</span></a>
+        <a href="#skills"><span data-de>Kenntnisse</span><span data-fr>Compétences</span></a>
+        <a href="#contact"><span data-de>Kontakt</span><span data-fr>Contact</span></a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang-btn" id="langBtn" aria-label="Sprache wechseln / Changer de langue">FR</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <!-- Pour ajouter une photo : remplacez la div "avatar" par
+           <img class="avatar" src="images/photo.jpg" alt="Laeticia Ndjatsana"> -->
+      <div class="avatar" aria-hidden="true">LN</div>
+      <div>
+        <p class="hero__kicker">
+          <span data-de>Studentin der Wirtschaftsinformatik</span>
+          <span data-fr>Étudiante en informatique de gestion</span>
+        </p>
+        <h1>Laeticia Ingrid<br>Ndjatsana Njiki</h1>
+        <p class="hero__lead">
+          <span data-de>SAP · Datenbankentwicklung · Webentwicklung · Business Intelligence</span>
+          <span data-fr>SAP · Développement de bases de données · Développement web · Business Intelligence</span>
+        </p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary"><span data-de>Kontakt aufnehmen</span><span data-fr>Me contacter</span></a>
+          <a href="#projects" class="btn btn--ghost"><span data-de>Projekte ansehen</span><span data-fr>Voir les projets</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== ÜBER MICH ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title"><span data-de>Über mich</span><span data-fr>À propos de moi</span></h2>
+        <p class="about__text">
+          <span data-de>Wirtschaftsinformatik-Studentin mit fundierten Kenntnissen in SAP, Datenbankentwicklung und Webentwicklung. Analytisch denkend, teamfähig und motiviert, theoretisches Wissen gezielt in der Praxis einzusetzen.</span>
+          <span data-fr>Étudiante en informatique de gestion avec de solides connaissances en SAP, en développement de bases de données et en développement web. Esprit analytique, sens du travail en équipe et motivée à mettre en pratique ses connaissances théoriques.</span>
+        </p>
+        <div class="facts">
+          <div class="fact"><span class="fact__label"><span data-de>Studium</span><span data-fr>Études</span></span><span class="fact__value">B.Sc. Wirtschaftsinformatik</span></div>
+          <div class="fact"><span class="fact__label"><span data-de>Hochschule</span><span data-fr>Établissement</span></span><span class="fact__value">HWG Ludwigshafen</span></div>
+          <div class="fact"><span class="fact__label"><span data-de>Standort</span><span data-fr>Lieu</span></span><span class="fact__value">Mannheim</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BERUFSERFAHRUNG =====
+         Le CV ne contient pas encore d'expérience professionnelle.
+         Pour en ajouter une, copiez un bloc <article class="item"> de la section
+         "Ausbildung" ci-dessous, collez-le ici et retirez les balises de commentaire.
+
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title"><span data-de>Berufserfahrung</span><span data-fr>Expérience professionnelle</span></h2>
+        <div class="timeline">
+          ... vos postes ici ...
+        </div>
+      </div>
+    </section>
+    -->
+
+    <!-- ===== AUSBILDUNG ===== -->
+    <section id="education" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title"><span data-de>Ausbildung</span><span data-fr>Formation</span></h2>
+        <div class="timeline">
+
+          <article class="item reveal">
+            <span class="item__date">03/2024 – <span data-de>heute</span><span data-fr>aujourd'hui</span></span>
+            <h3><span data-de>Bachelor in Wirtschaftsinformatik</span><span data-fr>Licence (Bachelor) en informatique de gestion</span></h3>
+            <p class="item__place">Hochschule für Wirtschaft und Gesellschaft, Ludwigshafen</p>
+            <ul>
+              <li><strong>Data Science &amp; KI:</strong> <span data-de>Maschinelles Lernen, Predictive Analytics (CRISP-DM), Datenaufbereitung, Text Mining, explorative Datenanalyse</span><span data-fr>Apprentissage automatique, analyse prédictive (CRISP-DM), préparation des données, text mining, analyse exploratoire</span></li>
+              <li><strong>Software Engineering:</strong> <span data-de>Objektorientierte Analyse und Design (UML), Vorgehensmodelle (Scrum, Wasserfall), Entwurfsmuster, Softwarelebenszyklus</span><span data-fr>Analyse et conception orientées objet (UML), modèles de processus (Scrum, cascade), design patterns, cycle de vie du logiciel</span></li>
+              <li><strong><span data-de>Web-Technologien &amp; Datenbanken:</span><span data-fr>Technologies web &amp; bases de données :</span></strong> <span data-de>Java, Python, SQL, HTML/CSS/JavaScript, MVC-Architektur, Entity-Relationship-Modellierung</span><span data-fr>Java, Python, SQL, HTML/CSS/JavaScript, architecture MVC, modélisation entité-association</span></li>
+              <li><strong>Business Intelligence &amp; ERP:</strong> <span data-de>SAP S/4HANA, SAP Fiori, ETL-Prozesse, Data Warehouse, Prozessmodellierung (BPMN 2.0)</span><span data-fr>SAP S/4HANA, SAP Fiori, processus ETL, data warehouse, modélisation de processus (BPMN 2.0)</span></li>
+            </ul>
+          </article>
+
+          <article class="item reveal">
+            <span class="item__date">08/2023</span>
+            <h3><span data-de>Deutsches Sprachzertifikat – DSH 2</span><span data-fr>Certificat de langue allemande – DSH 2</span></h3>
+            <p class="item__place">TU Clausthal</p>
+          </article>
+
+          <article class="item reveal">
+            <span class="item__date">09/2020 – 05/2022</span>
+            <h3><span data-de>Deutschkurse A1 bis C1</span><span data-fr>Cours d'allemand A1 à C1</span></h3>
+            <p class="item__place">Goethe-Institut, <span data-de>Jaunde (Kamerun)</span><span data-fr>Yaoundé (Cameroun)</span></p>
+          </article>
+
+          <article class="item reveal">
+            <span class="item__date">07/2019 – 06/2020</span>
+            <h3><span data-de>Abitur – Note: 2,1</span><span data-fr>Baccalauréat – Note : 2,1</span></h3>
+            <p class="item__place">Collège Saint-Benoît, <span data-de>Jaunde (Kamerun)</span><span data-fr>Yaoundé (Cameroun)</span></p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AKADEMISCHE PROJEKTE ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title"><span data-de>Akademische Projekte</span><span data-fr>Projets académiques</span></h2>
+        <div class="cards">
+
+          <article class="card reveal">
+            <span class="card__date">01/2026 – 03/2026</span>
+            <h3><span data-de>Webanwendung</span><span data-fr>Application web</span></h3>
+            <ul>
+              <li><span data-de>Konzeption und Entwicklung einer dynamischen Webanwendung zur Verwaltung von Musikinhalten</span><span data-fr>Conception et développement d'une application web dynamique de gestion de contenus musicaux</span></li>
+              <li><span data-de>Umsetzung der Server-seitigen Logik mit Java Servlets und JSP</span><span data-fr>Logique côté serveur avec Java Servlets et JSP</span></li>
+              <li><span data-de>Entwicklung einer relationalen Datenbankanbindung und Deployment auf Apache Tomcat</span><span data-fr>Connexion à une base de données relationnelle et déploiement sur Apache Tomcat</span></li>
+            </ul>
+            <div class="tags"><span>Java</span><span>Servlets</span><span>JSP</span><span>SQL</span><span>Tomcat</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__date">03/2026 – 06/2026</span>
+            <h3><span data-de>ERP-Praxisprojekt (SAP)</span><span data-fr>Projet pratique ERP (SAP)</span></h3>
+            <ul>
+              <li><span data-de>Anlegen von Materialien und Lieferanten in SAP Fiori (MM-Modul)</span><span data-fr>Création d'articles et de fournisseurs dans SAP Fiori (module MM)</span></li>
+              <li><span data-de>Praktische Übungen in den Modulen FI, CO und MM</span><span data-fr>Exercices pratiques dans les modules FI, CO et MM</span></li>
+              <li><span data-de>Durchführung von Buchungen und Stammdatenpflege im SAP-System</span><span data-fr>Comptabilisations et gestion des données de base dans SAP</span></li>
+            </ul>
+            <div class="tags"><span>SAP Fiori</span><span>MM</span><span>FI</span><span>CO</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__date">03/2025 – 07/2025</span>
+            <h3>Business Intelligence</h3>
+            <ul>
+              <li><span data-de>Extraktion von Verkaufsdaten aus verschiedenen Quellsystemen</span><span data-fr>Extraction de données de ventes depuis plusieurs systèmes sources</span></li>
+              <li><span data-de>Modellierung und Aufbau eines Data Warehouses sowie ETL-Prozesse</span><span data-fr>Modélisation et construction d'un data warehouse et de processus ETL</span></li>
+              <li><span data-de>Datenbereinigung und Optimierung mit SAP S/4HANA</span><span data-fr>Nettoyage et optimisation des données avec SAP S/4HANA</span></li>
+              <li><span data-de>Erstellung von Analysen zur Entscheidungsunterstützung</span><span data-fr>Création d'analyses d'aide à la décision</span></li>
+            </ul>
+            <div class="tags"><span>Data Warehouse</span><span>ETL</span><span>SAP S/4HANA</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__date">03/2025 – 06/2025</span>
+            <h3><span data-de>Prozessmanagement</span><span data-fr>Gestion des processus</span></h3>
+            <ul>
+              <li><span data-de>Analyse und Modellierung von Geschäftsprozessen mittels BPMN 2.0</span><span data-fr>Analyse et modélisation de processus métier avec BPMN 2.0</span></li>
+              <li><span data-de>Erarbeitung von Soll-Prozessen und Dokumentation für verschiedene Unternehmensbereiche</span><span data-fr>Élaboration de processus cibles et documentation pour différents services de l'entreprise</span></li>
+            </ul>
+            <div class="tags"><span>BPMN 2.0</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__date">03/2025 – 06/2025</span>
+            <h3><span data-de>Projektmanagement</span><span data-fr>Gestion de projet</span></h3>
+            <ul>
+              <li><span data-de>Simulation agiler Methoden (Scrum) inkl. Sprintplanung und Retrospektiven</span><span data-fr>Simulation de méthodes agiles (Scrum), y compris planification de sprints et rétrospectives</span></li>
+            </ul>
+            <div class="tags"><span>Scrum</span><span>Agile</span></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KENNTNISSE / SPRACHEN / INTERESSEN ===== -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title"><span data-de>Kenntnisse &amp; Sprachen</span><span data-fr>Compétences &amp; langues</span></h2>
+        <div class="grid3">
+          <div class="panel reveal">
+            <h3><span data-de>IT-Kenntnisse</span><span data-fr>Compétences informatiques</span></h3>
+            <div class="chips">
+              <span>Java <small><span data-de>(Grundkenntnisse)</span><span data-fr>(notions)</span></small></span>
+              <span>Python <small><span data-de>(Grundkenntnisse)</span><span data-fr>(notions)</span></small></span>
+              <span>SQL</span>
+              <span>SAP ERP / SAP S/4HANA</span>
+              <span>SAP Fiori</span>
+              <span><span data-de>ETL-Prozesse</span><span data-fr>Processus ETL</span></span>
+              <span><span data-de>Datenanalyse</span><span data-fr>Analyse de données</span></span>
+              <span>BPMN 2.0</span>
+              <span><span data-de>Scrum / Agile Methoden</span><span data-fr>Scrum / méthodes agiles</span></span>
+              <span>Microsoft Office</span>
+            </div>
+          </div>
+          <div class="panel reveal">
+            <h3><span data-de>Sprachen</span><span data-fr>Langues</span></h3>
+            <ul class="langs">
+              <li><span><span data-de>Französisch</span><span data-fr>Français</span></span><em><span data-de>Muttersprache</span><span data-fr>Langue maternelle</span></em></li>
+              <li><span><span data-de>Deutsch</span><span data-fr>Allemand</span></span><em><span data-de>Verhandlungssicher</span><span data-fr>Courant professionnel</span></em></li>
+              <li><span><span data-de>Englisch</span><span data-fr>Anglais</span></span><em><span data-de>Fließend</span><span data-fr>Courant</span></em></li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <h3><span data-de>Interessen</span><span data-fr>Centres d'intérêt</span></h3>
+            <ul class="interests">
+              <li>✈️ <span data-de>Reisen</span><span data-fr>Voyages</span></li>
+              <li>🎤 <span data-de>Singen</span><span data-fr>Chant</span></li>
+              <li>🎹 <span data-de>Klavier spielen</span><span data-fr>Piano</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2 class="section__title"><span data-de>Kontakt</span><span data-fr>Contact</span></h2>
+        <p><span data-de>Ich freue mich über Ihre Nachricht – etwa zu Praktika, Werkstudentenstellen oder Projekten.</span><span data-fr>N'hésitez pas à me contacter, par exemple pour un stage, un poste d'étudiante salariée ou un projet.</span></p>
+        <div class="contact__links">
+          <a class="btn btn--primary" href="mailto:ndjatsanaingrid@gmail.com">✉ ndjatsanaingrid@gmail.com</a>
+          <!-- Décommentez et complétez si vous voulez afficher ces liens :
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/VOTRE-PROFIL" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/VOTRE-PSEUDO" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--ghost" href="tel:+4917660373876">+49 176 60373876</a>
+          <a class="btn btn--ghost" href="cv.pdf" download>CV (PDF)</a>
+          -->
+        </div>
+        <p class="contact__loc">📍 Mannheim, <span data-de>Deutschland</span><span data-fr>Allemagne</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Laeticia Ingrid Ndjatsana Njiki</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
